@@ -1,0 +1,33 @@
+.perfil-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 30px 0 0 30px;
+}
+
+.nome-retangulo {
+    background: #edeeed;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: 1px solid #101010;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.titulo-lado {
+    background: #fff;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 0.95em;
+    color: #333;
+}
+
+.foto-circular {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #0b0b0b;
+}
